@@ -1,0 +1,18 @@
+==============SQL Basics============
+show databases;
+create database mydb;
+drop database mydb; 
+use mydb; 
+
+SHOW TABLES;
+DESCRIBE xxx;
+
+
+mysql -u root mydb < schema.sql
+sudo mysql --local-infile=1 mydb < load.sql
+mysql -u root mydb < drop.sql
+
+==============JDBC==================
+
+javac -cp mysql-connector-java-8.0.29.jar demo.java
+java  -cp .:mysql-connector-java-8.0.29.jar demo

@@ -9,7 +9,7 @@ create tables, load data, and run queries from a Java program using JDBC.
 
 - MySQL installed and running
 - JDK installed (`java` and `javac` available)
-- `mysql-connector-java-8.0.29.jar` in the project folder
+- `mysql-connector-java-8.0.29.jar` in the project folder (you can find one in the project folder on quercus or download it from mysql website for specific versions)
 
 ---
 
